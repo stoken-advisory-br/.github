@@ -13,9 +13,9 @@
 
 <br>
 
-[![](https://img.shields.io/badge/IA%20%26%20Dados-C5A059?style=for-the-badge&labelColor=1A1A1A)](https://stokenadvisory.com.br)&nbsp;
-[![](https://img.shields.io/badge/Automação%20Inteligente-C5A059?style=for-the-badge&labelColor=1A1A1A)](https://stokenadvisory.com.br)&nbsp;
-[![](https://img.shields.io/badge/Consultoria%20Estratégica-C5A059?style=for-the-badge&labelColor=1A1A1A)](https://stokenadvisory.com.br)
+[![](https://img.shields.io/badge/IA%20%26%20Dados-C5A059?style=for-the-badge&labelColor=1A1A1A)](https://stoken-advisory.vercel.app)&nbsp;
+[![](https://img.shields.io/badge/Automação%20Inteligente-C5A059?style=for-the-badge&labelColor=1A1A1A)](https://stoken-advisory.vercel.app)&nbsp;
+[![](https://img.shields.io/badge/Consultoria%20Estratégica-C5A059?style=for-the-badge&labelColor=1A1A1A)](https://stoken-advisory.vercel.app)
 
 <br>
 
@@ -265,7 +265,7 @@ Somos guiados por seis valores que definem como trabalhamos e como entregamos:
 
 <br>
 
-[![Website](https://img.shields.io/badge/Website-stokenadvisory.com.br-C5A059?style=for-the-badge&labelColor=1A1A1A)](https://stokenadvisory.com.br)
+[![Website](https://img.shields.io/badge/Website-stoken--advisory.vercel.app-C5A059?style=for-the-badge&labelColor=1A1A1A)](https://stoken-advisory.vercel.app)
 
 <br>
 
